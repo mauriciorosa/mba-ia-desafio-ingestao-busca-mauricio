@@ -18,7 +18,9 @@ mba-ia-desafio-ingestao-busca-mauricio
 │   ├── Dockerfile
 │   ├── db/
 │   │   └── init.sql
-│   └── dev.sh
+│   ├── dev.sh
+│   ├── stop.sh
+│   └── destroy.sh
 ├── src/
 │   ├── common.py
 │   ├── ingest.py
@@ -92,16 +94,38 @@ Opcao B - helper `dev.sh`:
 ./environment/dev.sh
 ```
 
+Para parar o container `app`:
+
+```bash
+./environment/stop.sh
+```
+
+Para destruir todo o ambiente (containers, rede e volumes do compose):
+
+```bash
+./environment/destroy.sh
+```
+
 Se aparecer `permission denied`, use:
 
 ```bash
 bash environment/dev.sh
 ```
 
+Ou execute com `bash` para qualquer helper:
+
+```bash
+bash environment/dev.sh
+bash environment/stop.sh
+bash environment/destroy.sh
+```
+
 Ou de permissao de execucao:
 
 ```bash
 chmod +x environment/dev.sh
+chmod +x environment/stop.sh
+chmod +x environment/destroy.sh
 ./environment/dev.sh
 ```
 
