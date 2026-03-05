@@ -1,0 +1,10 @@
+{
+  "name": "Python Docker Dev",
+  "dockerComposeFile": "../environment/docker-compose.yml",
+  "service": "app",
+  "workspaceFolder": "/app",
+  "extensions": [
+    "ms-python.python",
+    "ms-python.vscode-pylance"
+  ]
+}
